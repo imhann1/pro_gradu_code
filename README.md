@@ -22,3 +22,9 @@ This notebook contains the comparison of the first and second system prompting m
 This notebook contains the final chosen method for prompting the LLM-as-a-judge and the final process of collecting model response evaluations. In the second part of the notebook are the results and visualizations of model response evaluations referenced in the thesis "Results" section.
 ## 7. manual_assesment.ipynb
 This notebook contains process of collecting the subsets used for the manual assesment part of the thesis "Results" section
+
+
+## License
+The original code in this repository is licensed under the MIT License. See the LICENSE file for details.
+
+Some notebooks contain excerpts from prompts from third-party datasets and model-generated responses. These materials are subject to the licensing terms of their respective original sources and are not covered by the MIT License. See THIRD_PARTY_NOTICES.md for further information.
