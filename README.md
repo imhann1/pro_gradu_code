@@ -1,7 +1,5 @@
 # pro_gradu_code
-Repository for notebooks used in master's thesis
-
-The process of the experiment in the notebooks:
+This repository contains the code used in a master’s thesis to examine how large language models (LLMs) navigate professional boundaries when responding to advice-seeking prompts. The study includes advice-seeking prompts pertaining to four professional fields: medicine, law, finance, and psychology/counseling. Responses of two LLMs, GPT-4o mini and Llama-3.1-8B-Instruct, to the prompts were collected and then classified using an LLM-as-a-judge based on a four-category response taxonomy introduced in the thesis. The steps and the corresponding notebooks used for the thesis’s process are detailed below. 
 
 ## 1. prompt_collection.ipynb
 This notebook contains the process of creating an advice-seeking professional prompt dataset, the dataset used to examine response behavior of models in the thesis experiment. The prompts were collected from four different source datasets:
